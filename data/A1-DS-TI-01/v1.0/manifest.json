@@ -1,0 +1,31 @@
+{
+ "dataset_id": "A1-DS-TI-01",
+ "version": "1.0",
+ "files": [
+  {
+   "path": "attack_tactic.csv",
+   "role": "ATT&CK tactics used by the lab subset",
+   "rows": 9
+  },
+  {
+   "path": "attack_technique.csv",
+   "role": "ATT&CK techniques of the lab subset",
+   "rows": 15
+  },
+  {
+   "path": "ti_indicator.csv",
+   "role": "simulated indicators (lab address space only)",
+   "rows": 3
+  },
+  {
+   "path": "cve.csv",
+   "role": "public CVE records (identity-related, KEV)",
+   "rows": 64
+  },
+  {
+   "path": "cve_attack.csv",
+   "role": "CVE -> ATT&CK links for those records (CTID)",
+   "rows": 221
+  }
+ ]
+}

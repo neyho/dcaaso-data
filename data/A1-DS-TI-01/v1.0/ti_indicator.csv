@@ -1,0 +1,4 @@
+indicator,type,techniques,confidence,source,description
+100.120.0.0/16,cidr,T1110.003;T1110.004,0.8,lab-simulated,Lagos lab range: password-spraying infrastructure
+100.121.0.0/16,cidr,T1078,0.6,lab-simulated,Hanoi lab range: sign-ins with stolen valid credentials
+python-requests,user-agent,T1550.001;T1528,0.5,lab-simulated,Scripted HTTP client seen replaying stolen application tokens

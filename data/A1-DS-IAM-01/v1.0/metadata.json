@@ -1,0 +1,14 @@
+{
+ "dataset_id": "A1-DS-IAM-01",
+ "version": "1.0",
+ "created": "2026-10-23",
+ "generator": "generators/plan/generate_plan.py",
+ "records": 38,
+ "by_entity_type": {
+  "HUMAN": 36,
+  "MICROSERVICE": 1,
+  "AI_AGENT": 1
+ },
+ "population_seed": 20261006,
+ "credentials": "not part of the dataset; the lab derives them from the id"
+}

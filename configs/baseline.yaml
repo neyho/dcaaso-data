@@ -1,0 +1,9 @@
+# Generation parameters of the A1 data package (v1.0). One line per run: seed, attack context,
+# number of training days that also carry the attacks (contaminated training).
+days: 14                # simulated business days per run
+train_days: 10          # days 1-10 train, days 11-14 test
+start: 2025-09-08       # first simulated business day (a Monday)
+runs: r1, r2            # runs of the release (same attacks, foreign vs. the victim's usual context)
+r1: seed=1 attacks=foreign train_attack_days=0
+r2: seed=1 attacks=in-context train_attack_days=0
+r3: seed=1 attacks=foreign train_attack_days=2   # not in the release: a 1.4 experiment (contaminated training), generated with --run r3 --out <dir>

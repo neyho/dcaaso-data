@@ -1,0 +1,195 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "A1-DS-TI-01 tables",
+ "type": "object",
+ "properties": {
+  "attack_tactic": {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "tactic",
+   "type": "object",
+   "properties": {
+    "tactic_id": {
+     "type": "string",
+     "description": ""
+    },
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "shortname": {
+     "type": "string",
+     "description": ""
+    },
+    "attack_version": {
+     "type": "string",
+     "description": ""
+    }
+   },
+   "required": [
+    "tactic_id",
+    "name",
+    "shortname"
+   ],
+   "additionalProperties": true
+  },
+  "attack_technique": {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "technique",
+   "type": "object",
+   "properties": {
+    "technique_id": {
+     "type": "string",
+     "description": ""
+    },
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "parent_id": {
+     "type": "string",
+     "description": ""
+    },
+    "tactics": {
+     "type": "string",
+     "description": ""
+    },
+    "url": {
+     "type": "string",
+     "description": ""
+    },
+    "attack_version": {
+     "type": "string",
+     "description": ""
+    }
+   },
+   "required": [
+    "technique_id",
+    "name",
+    "tactics"
+   ],
+   "additionalProperties": true
+  },
+  "ti_indicator": {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "indicator",
+   "type": "object",
+   "properties": {
+    "indicator": {
+     "type": "string",
+     "description": ""
+    },
+    "type": {
+     "type": "string",
+     "description": "",
+     "enum": [
+      "cidr",
+      "user-agent"
+     ]
+    },
+    "techniques": {
+     "type": "string",
+     "description": ""
+    },
+    "confidence": {
+     "type": [
+      "number",
+      "string"
+     ],
+     "description": ""
+    },
+    "source": {
+     "type": "string",
+     "description": ""
+    },
+    "description": {
+     "type": "string",
+     "description": ""
+    }
+   },
+   "required": [
+    "indicator",
+    "type",
+    "techniques"
+   ],
+   "additionalProperties": true
+  },
+  "cve": {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "cve",
+   "type": "object",
+   "properties": {
+    "cve_id": {
+     "type": "string",
+     "description": ""
+    },
+    "published": {
+     "type": "string",
+     "description": ""
+    },
+    "cvss_base_score": {
+     "type": [
+      "number",
+      "string"
+     ],
+     "description": ""
+    },
+    "cvss_severity": {
+     "type": "string",
+     "description": ""
+    },
+    "cwes": {
+     "type": "string",
+     "description": ""
+    },
+    "in_kev": {
+     "type": "string",
+     "description": ""
+    },
+    "kev_date_added": {
+     "type": "string",
+     "description": ""
+    },
+    "description": {
+     "type": "string",
+     "description": ""
+    }
+   },
+   "required": [
+    "cve_id"
+   ],
+   "additionalProperties": true
+  },
+  "cve_attack": {
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "title": "link",
+   "type": "object",
+   "properties": {
+    "cve_id": {
+     "type": "string",
+     "description": ""
+    },
+    "technique_id": {
+     "type": "string",
+     "description": ""
+    },
+    "mapping_type": {
+     "type": "string",
+     "description": ""
+    },
+    "source": {
+     "type": "string",
+     "description": ""
+    },
+    "attack_version": {
+     "type": "string",
+     "description": ""
+    }
+   },
+   "required": [
+    "cve_id",
+    "technique_id"
+   ],
+   "additionalProperties": true
+  }
+ }
+}

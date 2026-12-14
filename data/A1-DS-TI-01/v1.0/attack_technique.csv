@@ -1,0 +1,16 @@
+technique_id,name,parent_id,tactics,url,attack_version
+T1078,Valid Accounts,,stealth;persistence;privilege-escalation;initial-access,https://attack.mitre.org/techniques/T1078,19.2
+T1087,Account Discovery,,discovery,https://attack.mitre.org/techniques/T1087,19.2
+T1098,Account Manipulation,,persistence;privilege-escalation,https://attack.mitre.org/techniques/T1098,19.2
+T1098.003,Additional Cloud Roles,T1098,persistence;privilege-escalation,https://attack.mitre.org/techniques/T1098/003,19.2
+T1110,Brute Force,,credential-access,https://attack.mitre.org/techniques/T1110,19.2
+T1110.003,Password Spraying,T1110,credential-access,https://attack.mitre.org/techniques/T1110/003,19.2
+T1110.004,Credential Stuffing,T1110,credential-access,https://attack.mitre.org/techniques/T1110/004,19.2
+T1136,Create Account,,persistence,https://attack.mitre.org/techniques/T1136,19.2
+T1213,Data from Information Repositories,,collection,https://attack.mitre.org/techniques/T1213,19.2
+T1528,Steal Application Access Token,,credential-access,https://attack.mitre.org/techniques/T1528,19.2
+T1539,Steal Web Session Cookie,,credential-access,https://attack.mitre.org/techniques/T1539,19.2
+T1550,Use Alternate Authentication Material,,lateral-movement,https://attack.mitre.org/techniques/T1550,19.2
+T1550.001,Application Access Token,T1550,lateral-movement,https://attack.mitre.org/techniques/T1550/001,19.2
+T1567,Exfiltration Over Web Service,,exfiltration,https://attack.mitre.org/techniques/T1567,19.2
+T1621,Multi-Factor Authentication Request Generation,,credential-access,https://attack.mitre.org/techniques/T1621,19.2

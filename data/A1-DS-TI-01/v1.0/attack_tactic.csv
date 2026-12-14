@@ -1,0 +1,10 @@
+tactic_id,name,shortname,attack_version
+TA0001,Initial Access,initial-access,19.2
+TA0003,Persistence,persistence,19.2
+TA0004,Privilege Escalation,privilege-escalation,19.2
+TA0005,Stealth,stealth,19.2
+TA0006,Credential Access,credential-access,19.2
+TA0007,Discovery,discovery,19.2
+TA0008,Lateral Movement,lateral-movement,19.2
+TA0009,Collection,collection,19.2
+TA0010,Exfiltration,exfiltration,19.2

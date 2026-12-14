@@ -1,0 +1,5 @@
+dataset_id,name,type,purpose,scenarios,ground_truth,version,record_count,format,location,generator,contains_personal_data,pseudonymised,integrity
+A1-DS-IAM-01,Synthetic Identity Population,synthetic,IEM testing,"A1-IEM-01..05, A1-CTX-01..06",no,1.0,38,CSV,data/A1-DS-IAM-01/v1.0,generators/plan/generate_plan.py,no,n/a,checksums.sha256
+A1-DS-EVENT-01,Synthetic Contextual Access & API Events,synthetic,authentication and context (IEM/CTX),"A1-IEM-01..05, A1-CTX-01..04, A1-IGW-01",no,per run,"per run",NDJSON,lab runs/<run>/events.ndjson,lab prototypes (output of a run),no,n/a,run report
+A1-DS-SEC-01,Labeled Security & Anomaly Events,synthetic,AI anomaly detection,"A1-AI-01..05",yes,1.0,"3807 requests (r1, r2)",CSV (requests) + NDJSON (plan),data/A1-DS-SEC-01/v1.0,generators/plan/generate_plan.py,no,n/a,checksums.sha256
+A1-DS-TI-01,Threat Intelligence Reference Dataset,public + derived,TI enrichment,"A1-AI-06",partly,1.0,"9 tactics, 15 techniques, 3 indicators, 64 CVE, 221 links",CSV,data/A1-DS-TI-01/v1.0,generators/plan/generate_plan.py (public reference snapshots),no,n/a,checksums.sha256

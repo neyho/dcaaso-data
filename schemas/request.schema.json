@@ -1,0 +1,97 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "A1-DS-SEC-01 request",
+ "type": "object",
+ "properties": {
+  "request_id": {
+   "type": "string",
+   "description": "<run>-<seq>, the id the lab sends as X-Request-Id"
+  },
+  "ts": {
+   "type": "string",
+   "description": "ISO-8601 UTC, simulated calendar"
+  },
+  "step": {
+   "type": "string",
+   "description": "",
+   "enum": [
+    "authorize",
+    "login",
+    "token",
+    "api",
+    "federation-start",
+    "external-authorize",
+    "external-login",
+    "federation-callback"
+   ]
+  },
+  "actor": {
+   "type": "string",
+   "description": "who really acts: an identity, or attacker@<ip>"
+  },
+  "actor_kind": {
+   "type": "string",
+   "description": "",
+   "enum": [
+    "human",
+    "machine",
+    "partner",
+    "attacker"
+   ]
+  },
+  "account": {
+   "type": "string",
+   "description": "the account used (empty for a spray that tries names)"
+  },
+  "scenario": {
+   "type": "string",
+   "description": "",
+   "enum": [
+    "normal",
+    "password-spray",
+    "valid-account-abuse",
+    "token-replay"
+   ]
+  },
+  "technique": {
+   "type": "string",
+   "description": "ATT&CK technique ids, ';'-separated, empty for NORMAL"
+  },
+  "ground_truth": {
+   "type": "string",
+   "description": "",
+   "enum": [
+    "NORMAL",
+    "ANOMALY"
+   ]
+  },
+  "variant": {
+   "type": "string",
+   "description": "office, late, travel, mobile, typo, job, federated or the attack variant"
+  },
+  "ip": {
+   "type": "string",
+   "description": ""
+  },
+  "user_agent": {
+   "type": "string",
+   "description": ""
+  },
+  "resource": {
+   "type": "string",
+   "description": "/api/... for api steps"
+  }
+ },
+ "required": [
+  "request_id",
+  "ts",
+  "step",
+  "actor",
+  "actor_kind",
+  "scenario",
+  "ground_truth",
+  "ip",
+  "user_agent"
+ ],
+ "additionalProperties": true
+}

@@ -1,0 +1,29 @@
+{
+ "dataset_id": "A1-DS-SEC-01",
+ "version": "1.0",
+ "created": "2026-10-23",
+ "generator": "generators/plan/generate_plan.py",
+ "runs": {
+  "r1": {
+   "seed": 1,
+   "attacks": "foreign",
+   "train_attack_days": 0,
+   "sessions": 313,
+   "requests": 1917,
+   "anomalous_requests": 379
+  },
+  "r2": {
+   "seed": 1,
+   "attacks": "in-context",
+   "train_attack_days": 0,
+   "sessions": 309,
+   "requests": 1890,
+   "anomalous_requests": 393
+  }
+ },
+ "days": 14,
+ "train_days": 10,
+ "split": "by simulated day: days 1-10 train, later days test",
+ "anomaly_type": "credential_abuse",
+ "attack_version": "19.2"
+}

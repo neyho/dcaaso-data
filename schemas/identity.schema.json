@@ -1,0 +1,116 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "A1-DS-IAM-01 identity",
+ "type": "object",
+ "properties": {
+  "entity_id": {
+   "type": "string",
+   "description": "unique id: usr-NNN, agt-NN, svc-NN, ext-NN"
+  },
+  "entity_type": {
+   "type": "string",
+   "description": "",
+   "enum": [
+    "HUMAN",
+    "AI_AGENT",
+    "MICROSERVICE"
+   ]
+  },
+  "name": {
+   "type": "string",
+   "description": "synthetic name"
+  },
+  "role": {
+   "type": "string",
+   "description": "primary role",
+   "enum": [
+    "user",
+    "supervisor",
+    "analyst",
+    "auditor",
+    "agent",
+    "service",
+    "partner",
+    "agt-01",
+    "svc-01"
+   ]
+  },
+  "roles": {
+   "type": "string",
+   "description": "all roles, ';'-separated"
+  },
+  "department": {
+   "type": "string",
+   "description": "organisational unit (unit-1..unit-4) or empty"
+  },
+  "location": {
+   "type": "string",
+   "description": "home site"
+  },
+  "country": {
+   "type": "string",
+   "description": "ISO 3166-1 alpha-2"
+  },
+  "status": {
+   "type": "string",
+   "description": "",
+   "enum": [
+    "active",
+    "disabled"
+   ]
+  },
+  "auth_method": {
+   "type": "string",
+   "description": ""
+  },
+  "idp": {
+   "type": "string",
+   "description": "",
+   "enum": [
+    "lab",
+    "external"
+   ]
+  },
+  "ip": {
+   "type": "string",
+   "description": "usual address, 100.64.0.0/10"
+  },
+  "device": {
+   "type": "string",
+   "description": "device family derived from user_agent"
+  },
+  "user_agent": {
+   "type": "string",
+   "description": ""
+  },
+  "work_start_utc": {
+   "type": [
+    "number",
+    "string"
+   ],
+   "description": "usual start hour (UTC), humans only"
+  },
+  "work_hours": {
+   "type": [
+    "number",
+    "string"
+   ],
+   "description": "usual length of the working day"
+  },
+  "daily_activity": {
+   "type": [
+    "number",
+    "string"
+   ],
+   "description": "probability of a session per day"
+  }
+ },
+ "required": [
+  "entity_id",
+  "entity_type",
+  "role",
+  "status",
+  "auth_method"
+ ],
+ "additionalProperties": true
+}

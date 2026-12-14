@@ -1,0 +1,1051 @@
+{
+ "sources": [
+  {
+   "what": "MITRE ATT&CK Enterprise (STIX 2.1)",
+   "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.0.json",
+   "version": "20.0",
+   "rows": 867,
+   "sha256": "81113ba98afa2928f3dcff62022539f7ce30c315c32e14422f11ff95ce534352",
+   "release_modified": "2026-10-13T17:53:10.145Z",
+   "live": 706,
+   "revoked": 149,
+   "deprecated": 12,
+   "subtechniques": 497,
+   "with_data_components": 654,
+   "duplicate_technique_ids": [],
+   "parent_problems": []
+  },
+  {
+   "what": "CISA Known Exploited Vulnerabilities",
+   "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+   "version": "2026.10.21",
+   "rows": 1754,
+   "sha256": "ef8fffede5c472001da046c7751beb2a3242458896d0ce08da52b30968b8b56b",
+   "dateReleased": "2026-10-21T14:04:39.8983Z",
+   "declared_count": 1754,
+   "ransomware_known": 361
+  },
+  {
+   "what": "CTID Mappings Explorer KEV -> ATT&CK (enterprise)",
+   "url": "https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-explorer/a85e55af3c9fa55359a98621745b9b039a088bec/mappings/kev/attack-16.1/kev-07.28.2025/enterprise/kev-07.28.2025_attack-16.1-enterprise.json",
+   "version": "kev 07/28/2025 / ATT&CK 16.1",
+   "rows": 1183,
+   "sha256": "b57b3d382809d9159fdda6701d21f0e67a2d655444d89301caab2c39ad54bdc7",
+   "repo_commit": {
+    "date": "2026-10-05T02:10:19Z",
+    "sha": "a85e55af3c9fa55359a98621745b9b039a088bec"
+   },
+   "last_update": "08/28/2025",
+   "all_kev_files": [
+    "mappings/kev/attack-15.1/kev-02.13.2025/enterprise/kev-02.13.2025_attack-15.1-enterprise.json",
+    "mappings/kev/attack-16.1/kev-07.28.2025/enterprise/kev-07.28.2025_attack-16.1-enterprise.json"
+   ],
+   "skipped_rows": 0,
+   "cves": 419,
+   "techniques": 155,
+   "mapping_types": {
+    "exploitation_technique": 460,
+    "primary_impact": 407,
+    "secondary_impact": 316
+   },
+   "cves_not_in_current_kev": [],
+   "kev_cves_without_mapping": 1335,
+   "techniques_not_live_in_latest_attack": {
+    "T1070.001": "revoked_by T1685.005",
+    "T1562": "revoked_by T1685",
+    "T1562.001": "revoked_by T1685"
+   },
+   "rows_with_non_live_technique": 6
+  },
+  {
+   "what": "CVE records (CVE JSON 5, cvelistV5)",
+   "url": "https://github.com/CVEProject/cvelistV5/tree/5d410e2b02e4af130cabd2cd8ce01f5d6caf37b6",
+   "version": "commit 5d410e2b02e4 (2026-10-22T13:03:53Z)",
+   "rows": 64,
+   "sha256": null,
+   "requested": 64,
+   "failed": [],
+   "from_ctid_selection": 60,
+   "named": [
+    "CVE-2015-9235",
+    "CVE-2022-21449",
+    "CVE-2023-4966",
+    "CVE-2021-44228"
+   ],
+   "cvss_versions": {
+    "3.0": 4,
+    "3.1": 58,
+    "4.0": 1,
+    "None": 1
+   },
+   "cvss_from_adp": 15,
+   "without_cvss": [
+    "CVE-2015-9235"
+   ],
+   "with_cpes": 24,
+   "in_kev": 62
+  },
+  {
+   "what": "Lab TI feed (ti-feed.edn) as STIX 2.1",
+   "url": "<lab>/resources/lab/ti-feed.edn",
+   "version": "dcaaso-lab-ti v1",
+   "rows": 3,
+   "sha256": "78648793a40aa328b34b6dc18388821ec1e662f40778b9b74aa62b2e8f89683f",
+   "stix_objects": {
+    "identity": 2,
+    "indicator": 3,
+    "relationship": 5,
+    "marking-definition": 1,
+    "attack-pattern": 5
+   },
+   "stix2_library": "3.0.2",
+   "id_rule": "uuid5(uuid5(NAMESPACE_URL,'urn:dcaaso:lab-ti'), '<feed>|<kind>|<key>')"
+  },
+  {
+   "what": "Lab software inventory (deps.edn + java runtime)",
+   "url": "<lab>/deps.edn",
+   "version": "Java(TM) SE Runtime Environment 21.0.12+7-LTS-jvmci-23.1-b96 / Oracle Corporation Oracle GraalVM 21.0.12+7.1",
+   "rows": 32,
+   "sha256": null,
+   "software": {
+    "java": {
+     "vendor": "oracle",
+     "product": "graalvm_for_jdk",
+     "name": "Oracle GraalVM for JDK",
+     "version": "21.0.12"
+    },
+    "clojure": {
+     "vendor": "clojure",
+     "product": "clojure",
+     "name": "Clojure",
+     "version": "1.12.4"
+    },
+    "http-kit": {
+     "vendor": "http-kit",
+     "product": "http-kit",
+     "name": "http-kit",
+     "version": "2.8.0"
+    },
+    "ring-core": {
+     "vendor": "ring-clojure",
+     "product": "ring-core",
+     "name": "Ring core",
+     "version": "1.12.2"
+    },
+    "ring-codec": {
+     "vendor": "ring-clojure",
+     "product": "ring-codec",
+     "name": "Ring codec",
+     "version": "1.2.0"
+    },
+    "jsonista": {
+     "vendor": "metosin",
+     "product": "jsonista",
+     "name": "jsonista",
+     "version": "0.3.13"
+    },
+    "buddy-core": {
+     "vendor": "funcool",
+     "product": "buddy-core",
+     "name": "buddy-core",
+     "version": "1.12.0-430"
+    },
+    "buddy-sign": {
+     "vendor": "funcool",
+     "product": "buddy-sign",
+     "name": "buddy-sign",
+     "version": "3.6.1-359"
+    },
+    "buddy-hashers": {
+     "vendor": "funcool",
+     "product": "buddy-hashers",
+     "name": "buddy-hashers",
+     "version": "2.0.167"
+    }
+   }
+  }
+ ],
+ "generated_by": "a one-off download script (not part of the package); sources, versions and hashes below",
+ "lab_attack": {
+  "lab_version": "19.2",
+  "lab_techniques": 15,
+  "comparisons": [
+   {
+    "against": "19.2",
+    "missing": [],
+    "renamed": [],
+    "tactics_differ": [],
+    "parent_differs": [],
+    "url_differs": [],
+    "deprecated_or_revoked": [],
+    "tactic_table": []
+   },
+   {
+    "against": "20.0",
+    "missing": [],
+    "renamed": [],
+    "tactics_differ": [],
+    "parent_differs": [],
+    "url_differs": [],
+    "deprecated_or_revoked": [],
+    "tactic_table": []
+   },
+   {
+    "lab_release_vs_latest": "19.2 -> 20.0",
+    "techniques_added": 9,
+    "techniques_removed_or_revoked": [],
+    "renamed": [],
+    "tactics_changed": [],
+    "tactics_added": [],
+    "tactics_removed": []
+   }
+  ]
+ },
+ "cve_selection": {
+  "rule": "CTID KEV mapping CVEs with a mapped technique in T1078*, T1110*, T1550*, T1606*, T1556*, T1528, T1539, T1212, or T1190 with auth wording (capability_group auth_bypass/auth_missing/hardcoded_creds or description matching authenticat|credential|session|token|password|sign-?in|log-?in|saml|oauth|jwt|kerberos|ntlm). Score: +4 auth wording, +2 identity technique other than bare T1078, +1 bare T1078 only; ties newest CVE first; cap 60.",
+  "mapping_cves": 419,
+  "candidates": 77,
+  "picked": [
+   {
+    "cve_id": "CVE-2024-53704",
+    "score": 6,
+    "auth_wording": true,
+    "capability_group": "access_ctrl",
+    "identity_techniques": [
+     "T1078.004",
+     "T1212"
+    ],
+    "t1190": false,
+    "title": "SonicWall SonicOS SSLVPN Improper Authentication Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2020-12812",
+    "score": 6,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1556"
+    ],
+    "t1190": false,
+    "title": "Fortinet FortiOS SSL VPN Improper Authentication Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2020-8193",
+    "score": 6,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1556"
+    ],
+    "t1190": false,
+    "title": "Citrix ADC, Gateway, and SD-WAN WANOP Appliance Authorization Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2025-31161",
+    "score": 5,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "CrushFTP Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-55591",
+    "score": 5,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-37085",
+    "score": 5,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "VMware ESXi Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-46805",
+    "score": 5,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": true,
+    "title": "Ivanti Connect Secure and Policy Secure Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-20867",
+    "score": 5,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "VMware Tools Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-23131",
+    "score": 5,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": true,
+    "title": "Zabbix Frontend Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-1040",
+    "score": 5,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": true,
+    "title": "Sophos Firewall Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2025-49706",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "access_ctrl",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Microsoft SharePoint Improper Authentication Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2025-4427",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Ivanti Endpoint Manager Mobile (EPMM) Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2025-0108",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-27198",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "JetBrains TeamCity Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-4358",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Progress Telerik Report Server Authentication Bypass by Spoofing Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-42793",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "JetBrains TeamCity Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-38035",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Ivanti Sentry Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-36851",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_missing",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Juniper Junos OS SRX Series Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-36847",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_missing",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Juniper Junos OS EX Series Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-36846",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_missing",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Juniper Junos OS SRX Series Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-35078",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Ivanti Endpoint Manager Mobile Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-43939",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Hitachi Vantara Pentaho BA Server Authorization Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-40684",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Fortinet Multiple Products Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-44515",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Zoho Desktop Central Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-40539",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Zoho ManageEngine ADSelfService Plus Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-39226",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Grafana Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-37415",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Zoho ManageEngine ServiceDesk Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2013-0632",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Adobe ColdFusion Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2013-0625",
+    "score": 4,
+    "auth_wording": true,
+    "capability_group": "auth_bypass",
+    "identity_techniques": [],
+    "t1190": true,
+    "title": "Adobe ColdFusion Authentication Bypass Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2025-48928",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "other",
+    "identity_techniques": [
+     "T1212"
+    ],
+    "t1190": false,
+    "title": "TeleMessage TM SGNL Exposure of Core Dump File to an Unauthorized Control Sphere Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2025-48927",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "other",
+    "identity_techniques": [
+     "T1212"
+    ],
+    "t1190": false,
+    "title": "TeleMessage TM SGNL Initialization of a Resource with an Insecure Default Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-38475",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "other",
+    "identity_techniques": [
+     "T1528"
+    ],
+    "t1190": true,
+    "title": "Apache HTTP Server Improper Escaping of Output Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-13161",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "dir_traversal",
+    "identity_techniques": [
+     "T1550.002"
+    ],
+    "t1190": true,
+    "title": "Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-13160",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "dir_traversal",
+    "identity_techniques": [
+     "T1550.002"
+    ],
+    "t1190": true,
+    "title": "Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-13159",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "dir_traversal",
+    "identity_techniques": [
+     "T1550.002"
+    ],
+    "t1190": true,
+    "title": "Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-23397",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "priv_escalation",
+    "identity_techniques": [
+     "T1078",
+     "T1550.002"
+    ],
+    "t1190": false,
+    "title": "Microsoft Office Outlook Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-22948",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "default_cfg",
+    "identity_techniques": [
+     "T1078",
+     "T1212"
+    ],
+    "t1190": false,
+    "title": "VMware vCenter Server Incorrect Default File Permissions Vulnerability "
+   },
+   {
+    "cve_id": "CVE-2021-44168",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "access_ctrl",
+    "identity_techniques": [
+     "T1078.003"
+    ],
+    "t1190": false,
+    "title": "Fortinet FortiOS Arbitrary File Download"
+   },
+   {
+    "cve_id": "CVE-2020-1472",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "priv_escalation",
+    "identity_techniques": [
+     "T1110"
+    ],
+    "t1190": false,
+    "title": "Microsoft Netlogon Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2020-0688",
+    "score": 2,
+    "auth_wording": false,
+    "capability_group": "code_execution",
+    "identity_techniques": [
+     "T1110"
+    ],
+    "t1190": true,
+    "title": "Microsoft Exchange Server Validation Key Remote Code Execution Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2025-24016",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "untrusted_data",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Wazuh Server Deserialization of Untrusted Data Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-57968",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "unrestricted_upload",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Advantive VeraCore Unrestricted File Upload Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-21893",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "ssrf",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": true,
+    "title": "Ivanti Connect Secure, Policy Secure, and Neurons Server-Side Request Forgery (SSRF) Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-20399",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "command_injection",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Cisco NX-OS Command Injection Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2024-20359",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "priv_escalation",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Cisco ASA and FTD Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-41179",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "code_execution",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Trend Micro Apex One and Worry-Free Business Security Remote Code Execution Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-39780",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "command_injection",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "ASUS RT-AX55 Routers OS Command Injection Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-28252",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "priv_escalation",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-28229",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "priv_escalation",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Microsoft Windows CNG Key Isolation Service Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-27524",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "resource_mgmt",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": true,
+    "title": "Apache Superset Insecure Default Initialization of Resource Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-22952",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "code_execution",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": true,
+    "title": "Multiple SugarCRM Products Remote Code Execution Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-22515",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "access_ctrl",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": true,
+    "title": "Atlassian Confluence Data Center and Server Broken Access Control Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-21674",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "priv_escalation",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Microsoft Windows Advanced Local Procedure Call (ALPC) Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-20273",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "command_injection",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Cisco IOS XE Web UI Command Injection Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-20269",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "priv_mgmt",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-20118",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "code_execution",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Cisco Small Business RV Series Routers Command Injection Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2023-20109",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "oob",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Cisco IOS and IOS XE Group Encrypted Transport VPN Out-of-Bounds Write Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-41125",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "priv_escalation",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Microsoft Windows CNG Key Isolation Service Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-41082",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "code_execution",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Microsoft Exchange Server Remote Code Execution Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-41073",
+    "score": 1,
+    "auth_wording": false,
+    "capability_group": "priv_escalation",
+    "identity_techniques": [
+     "T1078"
+    ],
+    "t1190": false,
+    "title": "Microsoft Windows Print Spooler Privilege Escalation Vulnerability"
+   }
+  ],
+  "dropped_by_cap": [
+   {
+    "cve_id": "CVE-2022-37969",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-26904",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows User Profile Service Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-26500",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Veeam Backup & Replication Remote Code Execution Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-24521",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows CLFS Driver Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-22718",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows Print Spooler Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-22047",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows Client Server Runtime Subsystem (CSRSS) Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-21999",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows Print Spooler Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-21919",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows User Profile Service Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2022-20701",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Cisco Small Business RV Series Routers Stack-based Buffer Overflow Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-42321",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Exchange Server Remote Code Execution Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-41379",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows Installer Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-36934",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Microsoft Windows SAM Local Privilege Escalation Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-22899",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Ivanti Pulse Connect Secure Command Injection Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-22894",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Ivanti Pulse Connect Secure Collaboration Suite Buffer Overflow Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2021-20035",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "SonicWall SMA100 Appliances OS Command Injection Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2019-13608",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Citrix StoreFront Server XML External Entity (XXE) Processing Vulnerability"
+   },
+   {
+    "cve_id": "CVE-2019-11634",
+    "score": 1,
+    "identity_techniques": [
+     "T1078"
+    ],
+    "title": "Citrix Workspace Application and Receiver for Windows Remote Code Execution Vulnerability"
+   }
+  ],
+  "named_added": [
+   "CVE-2015-9235",
+   "CVE-2022-21449",
+   "CVE-2023-4966",
+   "CVE-2021-44228"
+  ]
+ },
+ "asset_cve_match": [
+  {
+   "asset": "java",
+   "asset_version": "21.0.12",
+   "cve_id": "CVE-2022-21449",
+   "verdict": "not-affected",
+   "entries": [
+    {
+     "vendor": "Oracle Corporation",
+     "product": "Java SE JDK and JRE",
+     "version": "Oracle Java SE:17.0.2",
+     "status": "affected"
+    },
+    {
+     "vendor": "Oracle Corporation",
+     "product": "Java SE JDK and JRE",
+     "version": "Oracle Java SE:18",
+     "status": "affected"
+    },
+    {
+     "vendor": "Oracle Corporation",
+     "product": "Java SE JDK and JRE",
+     "version": "Oracle GraalVM Enterprise Edition:21.3.1",
+     "status": "affected"
+    },
+    {
+     "vendor": "Oracle Corporation",
+     "product": "Java SE JDK and JRE",
+     "version": "Oracle GraalVM Enterprise Edition:22.0.0.2",
+     "status": "affected"
+    }
+   ]
+  }
+ ],
+ "classpath_check": {
+  "jars": 30,
+  "artifacts": [
+   "buddy:buddy-core:1.12.0-430",
+   "buddy:buddy-hashers:2.0.167",
+   "buddy:buddy-sign:3.6.1-359",
+   "cheshire:cheshire:5.13.0",
+   "clojurewerkz:scrypt:1.2.0",
+   "com.fasterxml.jackson.core:jackson-annotations:2.18.2",
+   "com.fasterxml.jackson.core:jackson-core:2.18.2",
+   "com.fasterxml.jackson.core:jackson-databind:2.18.2",
+   "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor:2.17.0",
+   "com.fasterxml.jackson.dataformat:jackson-dataformat-smile:2.17.0",
+   "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.18.2",
+   "com.lambdaworks:scrypt:1.4.0",
+   "commons-codec:commons-codec:1.17.1",
+   "commons-io:commons-io:2.16.1",
+   "crypto-equality:crypto-equality:1.0.1",
+   "crypto-random:crypto-random:1.2.1",
+   "http-kit:http-kit:2.8.0",
+   "metosin:jsonista:0.3.13",
+   "org.apache.commons:commons-fileupload2-core:2.0.0-M1",
+   "org.bouncycastle:bcpkix-jdk18on:1.78.1",
+   "org.bouncycastle:bcprov-jdk18on:1.78.1",
+   "org.bouncycastle:bcutil-jdk18on:1.78.1",
+   "org.clojure:clojure:1.12.4",
+   "org.clojure:core.specs.alpha:0.4.74",
+   "org.clojure:spec.alpha:0.5.238",
+   "org.ring-clojure:ring-core-protocols:1.12.2",
+   "org.ring-clojure:ring-websocket-protocols:1.12.2",
+   "ring:ring-codec:1.2.0",
+   "ring:ring-core:1.12.2",
+   "tigris:tigris:0.1.2"
+  ],
+  "log4j_present": false,
+  "hits": []
+ }
+}

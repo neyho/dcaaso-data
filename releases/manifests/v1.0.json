@@ -1,0 +1,60 @@
+{
+ "release": "1.0",
+ "generator": "generators/plan/generate_plan.py",
+ "config": "configs/baseline.yaml",
+ "datasets": {
+  "A1-DS-IAM-01": {
+   "version": "1.0",
+   "files": [
+    "data.csv",
+    "metadata.json",
+    "manifest.json"
+   ],
+   "checksums": {
+    "data.csv": "a34c0bb175c2093d4eacf7c62485d7425484dd597be8ff4032e2de967cba3753",
+    "metadata.json": "7b764683510af3bf7a9cff1e09def414e96a2e9040b342143302afcdc6868304",
+    "manifest.json": "aaf1733501c9eb15a13d12396b283e6d2824ed38b0ee2e1726f942f2bf22dae3"
+   }
+  },
+  "A1-DS-SEC-01": {
+   "version": "1.0",
+   "files": [
+    "requests-r1.csv",
+    "requests-r2.csv",
+    "plan-r1.ndjson",
+    "plan-r2.ndjson",
+    "metadata.json",
+    "manifest.json"
+   ],
+   "checksums": {
+    "requests-r1.csv": "e5970a65bfe2e0bb09ecedd064c90e79f12718b48f8c04bcad78cfa2e93c259e",
+    "requests-r2.csv": "b43bb4b98fc6ab86f7f7fdea9b7636873b70c00a1c23e157aa0489115490556b",
+    "plan-r1.ndjson": "57cc14f41bcd2ed27f5d76852d4e7d00b12485fafab236448e4091cc3f1a8024",
+    "plan-r2.ndjson": "5ff9dc6007c43ff1cd7c8079348a000fe2fa4378944f57e525e919d6e4691c49",
+    "metadata.json": "fd34c223793ae3030a06abbeda209fae68e8a754bcb8daededf7f0aa5549bd2d",
+    "manifest.json": "b559f36577d18c70908d1f2efd29b6336781f9b2867eb33a2a66e8617d0a2471"
+   }
+  },
+  "A1-DS-TI-01": {
+   "version": "1.0",
+   "files": [
+    "attack_tactic.csv",
+    "attack_technique.csv",
+    "ti_indicator.csv",
+    "cve.csv",
+    "cve_attack.csv",
+    "metadata.json",
+    "manifest.json"
+   ],
+   "checksums": {
+    "attack_tactic.csv": "be0455e834495b6fed27f51f636fbdbd3ed7afc1c9dfedd442905640c575a25d",
+    "attack_technique.csv": "70bca71333d7b37bcb89e2a421c1fd26469152c1210ced99f3bd617e30ef698e",
+    "ti_indicator.csv": "d3886ec35dfa092f497818442788a006158b66723208ee13b96d679f5f47c347",
+    "cve.csv": "9ad504e1776b4b5978143deb9899ce80b557bb631a04e1ddd950a051c851289f",
+    "cve_attack.csv": "68ca644429264846f3b5f5eff6f0c3a152aee4d53a58d040ef3b979b878377a0",
+    "metadata.json": "2ffad449bb6317e5d7c1cc2f55e903b3c21832ef1675548fbfa37d498475f6c2",
+    "manifest.json": "1c9c194c60e0804cd7342d1c033aa443138bcfc490dd4e11c8f8f0694cdb0fe2"
+   }
+  }
+ }
+}

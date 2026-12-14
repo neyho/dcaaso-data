@@ -1,0 +1,26 @@
+{
+ "dataset_id": "A1-DS-SEC-01",
+ "version": "1.0",
+ "files": [
+  {
+   "path": "requests-r1.csv",
+   "role": "every request of the run with its ground truth",
+   "rows": 1917
+  },
+  {
+   "path": "requests-r2.csv",
+   "role": "every request of the run with its ground truth",
+   "rows": 1890
+  },
+  {
+   "path": "plan-r1.ndjson",
+   "role": "the same requests grouped into sessions: the lab player's input",
+   "rows": 313
+  },
+  {
+   "path": "plan-r2.ndjson",
+   "role": "the same requests grouped into sessions: the lab player's input",
+   "rows": 309
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# Generation methodology
+
+The generator (`generators/plan/generate_plan.py`) creates the population and, for each run, plans every simulated business day from `configs/baseline.yaml`, the population and scenario parameters at the top of the script, and a seed: who works, when, from which address and device, which resources they open and with which pauses, and on attack days which attacks run, from which account and with which technique. From that plan it lists every HTTP request with its ground truth (`requests-<run>.csv`) and keeps the plan itself (`plan-<run>.ndjson`) as the lab player's input. Everything is written before anything runs.
+
+Normal behaviour follows each identity's profile (usual site, address, device and working hours) with controlled benign variation: a session from a phone, from another site, in the evening, or with a mistyped password first. Machines and the agent run on their own schedules. External users sign in through the external identity provider.
+
+Anomalies are injected as whole incidents on the test days: a password spray over every account, abuse of a supervisor's account with a stolen password followed by reads, and replay of a captured agent token. Run `r1` places them in a foreign context and `r2` in the victim's usual context. The same generator can produce further experiments for the prototypes (for example attacks already present during the training days, `--run r3`), which are not part of the dataset release.
+
+The lab's player sends the listed requests to the prototypes without random choices of its own and checks afterwards that it sent exactly the listed ones. The same configuration and seed give the same population, the same requests and the same plan; only measured durations and token identifiers of a run change. Validation checks the schemas, the consistency of the ground truth and the links between the datasets, and the reproducibility test regenerates the package and compares it byte for byte.
